@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mira-assistant"
+version = "0.1.0"
+description = "Russian-speaking assistant with console and Telegram interfaces."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "google-api-python-client",
+  "google-auth-oauthlib",
+  "markdown2",
+  "num2words",
+  "openai",
+  "pyTelegramBotAPI",
+  "requests",
+  "scipy",
+  "smolagents",
+  "SpeechRecognition",
+  "torch"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
